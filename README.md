@@ -6,6 +6,8 @@ An Android-first Flutter application for reading the Qur’an offline and
 listening to complete audio tafseer for all 114 Surahs of the Qur’an. It is
 designed to work fully offline, with no account, Firebase, or online backend.
 
+**Author:** Abdullahi Ahmad Bose
+
 ## App screenshots
 
 The following screenshots show the current Android app interface. They are
