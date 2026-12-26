@@ -398,3 +398,18 @@ fully bundled sideload build, or a subset-per-release approach. The Phase 4
 `SurahRecordingRepository` keeps this decision isolated from the UI. No real
 tafsir recordings are bundled today; only the temporary engine-test sample is
 declared in `pubspec.yaml`.
+
+## Licensing and third-party content
+
+The original application source code is licensed under the MIT License; see
+[LICENSE](LICENSE). That licence does not relicense the bundled Qur'an text,
+translation, catalogue data, fonts, or audio. Those materials retain their
+respective source licences and terms; see
+[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) and the in-app Qur'an sources
+screen before reusing or redistributing them.
+
+The temporary wedding-sermon recording at
+`assets/audio/sample/sample_tafseer.mp3` was created by the project owner for
+audio-engine testing. It is not a tafsir recording or Surah content, and it is
+excluded from the MIT code licence. No permission to reuse or redistribute
+that recording is granted by this repository's MIT licence.
