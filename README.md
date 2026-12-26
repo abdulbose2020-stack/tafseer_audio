@@ -6,6 +6,29 @@ An Android-first Flutter application for reading the Qur’an offline and
 listening to complete audio tafseer for all 114 Surahs of the Qur’an. It is
 designed to work fully offline, with no account, Firebase, or online backend.
 
+## App screenshots
+
+The following screenshots show the current Android app interface. They are
+authentic captures of the running application.
+
+### Surah catalogue
+
+<p align="center">
+  <img src="./Screenshot_20261226_131617.webp" alt="Tafseer Audio Surah catalogue showing all 114 Surahs, search, and revelation filters" width="300" />
+</p>
+
+### Qur’an reader
+
+<p align="center">
+  <img src="./Screenshot_20261226_132159.webp" alt="Qur’an reader displaying Surah Yusuf with Arabic Ayahs and Surah information" width="300" />
+</p>
+
+### Settings
+
+<p align="center">
+  <img src="./Screenshot_20261226_132700.webp" alt="Tafseer Audio settings showing Light, Dark, and System appearance options and Qur’an source acknowledgements" width="300" />
+</p>
+
 ## Status
 
 **Phases 0–4, the offline Qur’an reader, and the Qur’an data pipeline are
