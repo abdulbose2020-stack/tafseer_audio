@@ -1,5 +1,7 @@
 # Tafseer Audio
 
+[![Flutter CI](https://github.com/abdulbose2020-stack/tafseer_audio/actions/workflows/flutter.yml/badge.svg)](https://github.com/abdulbose2020-stack/tafseer_audio/actions/workflows/flutter.yml)
+
 An Android-first Flutter application for reading the Qur’an offline and
 listening to complete audio tafseer for all 114 Surahs of the Qur’an. It is
 designed to work fully offline, with no account, Firebase, or online backend.
